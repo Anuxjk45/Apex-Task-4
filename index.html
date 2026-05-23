@@ -1,0 +1,223 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Professional Portfolio</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- LOGIN PAGE -->
+
+<div class="login-container" id="loginContainer">
+
+  <div class="login-box">
+
+    <h2>Welcome Back</h2>
+
+    <p>Login To Continue</p>
+
+    <input type="text" placeholder="Enter Username">
+
+    <input type="password" placeholder="Enter Password">
+
+    <button onclick="login()">Login</button>
+
+  </div>
+
+</div>
+
+<!-- MAIN WEBSITE -->
+
+<div id="mainWebsite" style="display:none;">
+
+  <!-- NAVBAR -->
+
+  <header>
+
+    <nav>
+
+      <h2>MyPortfolio</h2>
+
+      <ul>
+
+        <li><a href="#about">About</a></li>
+
+        <li><a href="#projects">Projects</a></li>
+
+        <li><a href="#todo">Todo</a></li>
+
+        <li><a href="#products">Products</a></li>
+
+        <li><a href="#contact">Contact</a></li>
+
+      </ul>
+
+      <div class="nav-right">
+
+        <button id="darkModeBtn">🌙</button>
+
+        <div class="cart">
+          🛒 <span id="cartCount">0</span>
+        </div>
+
+      </div>
+
+    </nav>
+
+  </header>
+
+  <!-- HERO -->
+
+  <section class="hero">
+
+    <h1>Professional Portfolio Website</h1>
+
+    <p>HTML CSS JavaScript Full Project</p>
+
+  </section>
+
+  <!-- ABOUT -->
+
+  <section id="about" class="section">
+
+    <h2>About Me</h2>
+
+    <p>
+      I am a frontend developer skilled in HTML, CSS and JavaScript.
+      This website includes login system, dark mode, todo app,
+      product filtering, sorting and add to cart functionality.
+    </p>
+
+  </section>
+
+  <!-- PROJECTS -->
+
+  <section id="projects" class="section">
+
+    <h2>Projects</h2>
+
+    <div class="project-card">
+
+      <h3>Portfolio Website</h3>
+
+      <p>Responsive modern portfolio website.</p>
+
+    </div>
+
+    <div class="project-card">
+
+      <h3>Todo App</h3>
+
+      <p>Tasks stored using localStorage.</p>
+
+    </div>
+
+    <div class="project-card">
+
+      <h3>Product Listing Page</h3>
+
+      <p>Search, filter, sort and add to cart functionality.</p>
+
+    </div>
+
+  </section>
+
+  <!-- TODO -->
+
+  <section id="todo" class="section">
+
+    <h2>Todo App</h2>
+
+    <div class="todo-box">
+
+      <input type="text" id="taskInput" placeholder="Enter Task">
+
+      <button onclick="addTask()">Add Task</button>
+
+    </div>
+
+    <ul id="taskList"></ul>
+
+  </section>
+
+  <!-- PRODUCTS -->
+
+  <section id="products" class="section">
+
+    <h2>Products</h2>
+
+    <!-- CONTROLS -->
+
+    <div class="controls">
+
+      <input type="text" id="searchInput" placeholder="Search Product">
+
+      <select id="categoryFilter">
+
+        <option value="all">All Categories</option>
+
+        <option value="electronics">Electronics</option>
+
+        <option value="fashion">Fashion</option>
+
+        <option value="sports">Sports</option>
+
+      </select>
+
+      <select id="sortOption">
+
+        <option value="default">Sort By</option>
+
+        <option value="low-high">Price Low-High</option>
+
+        <option value="high-low">Price High-Low</option>
+
+      </select>
+
+    </div>
+
+    <!-- PRODUCTS GRID -->
+
+    <div class="product-grid" id="productContainer"></div>
+
+  </section>
+
+  <!-- CONTACT -->
+
+  <section id="contact" class="section">
+
+    <h2>Contact</h2>
+
+    <form class="contact-form">
+
+      <input type="text" placeholder="Your Name">
+
+      <input type="email" placeholder="Your Email">
+
+      <textarea placeholder="Your Message"></textarea>
+
+      <button type="submit">Send Message</button>
+
+    </form>
+
+  </section>
+
+  <!-- FOOTER -->
+
+  <footer>
+
+    <p>© 2026 Professional Portfolio Website</p>
+
+  </footer>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
